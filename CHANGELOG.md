@@ -2,6 +2,20 @@
 
 Every public version of Kryostrap. All of them are beta releases.
 
+## 0.9.4, 21 December 2026
+
+Updated for Roblox `version-c1f9d027352b4852`
+
+**Added**
+- Account Manager for multi-instance (Experimental page): add accounts with Roblox Quick Sign-In, launch them one after another, see avatar, name, PID, status, memory and CPU
+- Auto-relaunch, memory guard and window arrangement for running accounts
+
+**UI**
+- The settings window no longer opens tiny after an earlier session
+
+**Security**
+- Saved logins are encrypted with Windows and are always removed on uninstall
+
 ## 0.9.3, 20 December 2026
 
 Updated for Roblox `version-c1f9d027352b4852`

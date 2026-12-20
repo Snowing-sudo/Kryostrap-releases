@@ -30,7 +30,7 @@ Kryostrap replaces the normal Roblox launcher. It starts Roblox, keeps it up to 
 ## What is still unfinished
 
 - Only a few people have tested Kryostrap so far.
-- Multi-instance lets you run more than one Roblox window. It is experimental and off by default. Roblox can warn or ban your account for using it.
+- Multi-instance lets you run more than one Roblox window, and the Account Manager launches several accounts. Both are experimental and off by default. Roblox can warn or ban accounts for using them.
 - English has the most up-to-date text. Other languages may be behind.
 - Installing updates from inside Kryostrap is new in 0.9.1. If it fails, download the new version from this page.
 
