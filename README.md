@@ -12,7 +12,7 @@
 Kryostrap replaces the normal Roblox launcher. It starts Roblox, keeps it up to date and brings your settings together in one window.
 
 - Set a frame rate limit up to 360 FPS and adjust graphics, textures, lighting and more.
-- See whether Roblox is up to date on the Home page.
+- See whether Roblox is up to date on the Home page, and check for problems when it does not start.
 - Find any setting with `Ctrl+F` and save and launch with one button.
 - Manage Fast Flags, save profiles and see which flags Roblox still accepts.
 - Choose from six themes and nine animated backgrounds.
@@ -70,6 +70,8 @@ A SmartScreen warning can appear because Kryostrap is not signed yet. It does no
 ---
 
 This page is the only official place to download Kryostrap. Copies elsewhere are not from us.
+
+[Changelog](CHANGELOG.md) · [Report a problem](https://github.com/Snowing-sudo/Kryostrap-releases/issues/new/choose) · [Security](SECURITY.md)
 
 Kryostrap is not affiliated with Roblox Corporation.
 

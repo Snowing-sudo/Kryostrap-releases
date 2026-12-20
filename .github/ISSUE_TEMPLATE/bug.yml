@@ -1,0 +1,44 @@
+name: Report a problem
+description: Something in Kryostrap does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the [latest release](https://github.com/Snowing-sudo/Kryostrap-releases/releases/latest) and existing reports first.
+        **This page is public.** Never include account names, cookies, private server links or log files you have not read.
+  - type: input
+    id: version
+    attributes:
+      label: Kryostrap version
+      description: Shown in the launch menu and under About
+      placeholder: 0.9.2 beta
+    validations: { required: true }
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations: { required: true }
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options: [Installation, Starting Roblox, Updating, Settings, Fast Flags, Mods, Multi-instance, Something else]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: One problem per report, with the steps that lead to it
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Instead of ..., ...
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: Copied details
+      description: If an error window appeared, select "Copy details" there and paste the text here. Your Windows user name is already removed.
+      render: text
