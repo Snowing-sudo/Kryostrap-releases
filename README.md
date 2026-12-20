@@ -32,7 +32,7 @@ Kryostrap replaces the normal Roblox launcher. It starts Roblox, keeps it up to 
 - Only a few people have tested Kryostrap so far.
 - Multi-instance lets you run more than one Roblox window. It is experimental and off by default. Roblox can warn or ban your account for using it.
 - English has the most up-to-date text. Other languages may be behind.
-- Kryostrap cannot install its own updates yet. You need to download new versions yourself.
+- Installing updates from inside Kryostrap is new in 0.9.1. If it fails, download the new version from this page.
 
 ## How to uninstall
 
@@ -41,7 +41,7 @@ Open **Windows Settings → Apps**, find **Kryostrap** and select **Uninstall**.
 ## Privacy
 
 Kryostrap has no ads, requires no extra account and sends no tracking data or crash reports.<br>
-Update checks, activity tracking and Discord status are off by default.<br>
+Activity tracking and Discord status are off by default. Opening Kryostrap asks GitHub for a newer version, which you can turn off under Settings, General.<br>
 Sign-in tickets and private server codes are removed from logs.
 
 ## Questions
