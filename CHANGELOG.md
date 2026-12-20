@@ -2,6 +2,18 @@
 
 Every public version of Kryostrap. All of them are beta releases.
 
+## 0.9.3, 20 December 2026
+
+Updated for Roblox `version-c1f9d027352b4852`
+
+**Improved**
+- "Check for problems" clears old results and says what to do after a repair
+- Switching Roblox links back on includes Roblox Studio
+
+**Fixed**
+- Copied error details stay available after Kryostrap closes
+- An update that cannot restart Kryostrap explains what to do
+
 ## 0.9.2, 20 December 2026
 
 Updated for Roblox `version-c1f9d027352b4852`
