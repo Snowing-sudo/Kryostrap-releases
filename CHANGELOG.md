@@ -2,6 +2,13 @@
 
 Every public version of Kryostrap. All of them are beta releases.
 
+## 0.9.6, 21 December 2026 (hotfix)
+
+- Show usernames, account pictures and the Connected status now work for Roblox windows that were opened outside Kryostrap
+- The Account Manager opens quickly even when Roblox has written a very large log
+- Restart and Stop all ask before they end a game
+- Shortcuts show the current logo after an update
+
 ## 0.9.5, 21 December 2026
 
 - The Account Manager now holds everything for multi-instance: accounts, other Roblox windows, frame rates, Restart and Close
