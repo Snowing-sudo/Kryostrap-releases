@@ -2,6 +2,21 @@
 
 Every public version of Kryostrap. All of them are beta releases.
 
+## 0.9.5, 21 December 2026
+
+- The Account Manager now holds everything for multi-instance: accounts, other Roblox windows, frame rates, Restart and Close
+- Running games are never closed or restarted automatically. A frozen window or high memory only shows a warning
+- Smooth background windows: Windows no longer slows down Roblox windows that are not in front
+- Auto-relaunch only follows a game that closed or crashed, waits longer after each failure and stops after five
+- New windows wait while the PC is low on memory
+- Watching 20 windows takes about 6 ms every 2 seconds
+- Repairing Roblox in quiet mode no longer closes several running games
+
+**UI**
+- Readable contrast in every theme, a cleaner Light theme, and two new themes: True Black and Linen
+- Refined scroll bars, menus and drop-downs
+- A simpler Experimental page
+
 ## 0.9.4, 21 December 2026
 
 Updated for Roblox `version-c1f9d027352b4852`
