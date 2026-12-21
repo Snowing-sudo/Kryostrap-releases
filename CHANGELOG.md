@@ -2,6 +2,22 @@
 
 Every public version of Kryostrap. All of them are beta releases.
 
+## 0.9.7, 21 December 2026
+
+- Closed windows are now removed from memory completely, for long sessions without growing memory use
+- The Account Manager shows when a window is no longer in a game, and Restart returns to the same game
+- Fixed launches in the Account Manager that could get stuck, start twice or be lost
+- Restart and Stop all can only act on the windows you confirmed
+- Saved logins are never overwritten when Windows cannot open them
+- New Roblox packages are placed correctly without an update of Kryostrap
+- Roblox updates download 14 MB less
+- Clean up now includes old Roblox logs, which can grow to hundreds of megabytes a day
+- Every new Roblox version is now tested automatically
+
+**UI**
+- Status badges are easier to read
+- The Account Manager keeps its scroll position while it refreshes
+
 ## 0.9.6, 21 December 2026 (hotfix)
 
 - Show usernames, account pictures and the Connected status now work for Roblox windows that were opened outside Kryostrap
