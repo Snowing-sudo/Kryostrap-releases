@@ -12,7 +12,7 @@ body:
     attributes:
       label: Kryostrap version
       description: Shown in the launch menu and under About
-      placeholder: 0.9.2 beta
+      placeholder: 0.10.0 beta
     validations: { required: true }
   - type: dropdown
     id: windows
@@ -24,7 +24,7 @@ body:
     id: area
     attributes:
       label: Where does it happen?
-      options: [Installation, Starting Roblox, Updating, Settings, Fast Flags, Mods, Multi-instance, Something else]
+      options: [Installation, Starting Roblox, Updating, Settings, Fast Flags, Mods, Account Manager and multi-instance, Something else]
     validations: { required: true }
   - type: textarea
     id: what

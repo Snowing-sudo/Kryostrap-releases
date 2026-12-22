@@ -1,0 +1,62 @@
+# Privacy
+
+Effective 22 December 2026. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
+
+**In short:** the app has no analytics, advertising, crash reports or accounts of its own. We do not receive data from it.
+
+## Who is responsible
+
+Kryostrap is published by [Snowing-sudo](https://github.com/Snowing-sudo) on GitHub. Private questions: [private report](https://github.com/Snowing-sudo/Kryostrap-releases/security/advisories/new).
+
+## What the app keeps on your PC
+
+| Data | Why | How long |
+|---|---|---|
+| Settings, Fast Flags, mods, themes | To work the way you set it up | Until you delete it or uninstall |
+| Saved Roblox sign-ins | Only if you add accounts to the Account Manager. Encrypted with Windows for your Windows user | Until you remove the account or uninstall |
+| Last five games | Only with activity tracking and recent games on | Until you select Forget, or uninstall |
+| Logs | To find faults. Sign-in tickets and private server codes are removed first | The newest ones are kept, older ones are deleted |
+
+You can uninstall Kryostrap and keep your settings, or remove everything. Copies you made yourself, such as an exported profile, stay where you put them.
+
+## Which services the app contacts
+
+Each of them receives your IP address and technical details of the request, as with any website, and handles them under its own policy.
+
+| Service | When | What for |
+|---|---|---|
+| Roblox and its download servers | Installing, updating and starting Roblox, and showing games, account names and pictures | The game, and your sign-in if you use the Account Manager |
+| Roblox Developer Forum | Fast Flags are checked | The public list of accepted flags |
+| GitHub | The app opens and update checks are on, or you install an update | New versions |
+| ipinfo.io | Only with server location on | The location of the game server. It receives the server's address and, like every service, yours |
+| weao.xyz | Only with the executor check on | The public status of a tool you choose |
+| Discord app on your PC | Only with Discord status on | Shows your game to people who can see your Discord profile |
+
+Links you open in the app lead to websites with their own policies.
+
+## The Discord server
+
+- **Discord** processes everything you post there under its [Privacy Policy](https://discord.com/privacy).
+- **The Kryostrap bot** posts versions and status. It reads which emoji you chose in the notifications channel and gives you the matching role. It does not read your messages, and it stores nothing outside Discord.
+- **/download** is answered by a small program on Cloudflare. Discord sends it the command together with your public profile. The program uses only the command, keeps nothing and has logging turned off. Cloudflare processes technical data to run the service under its [Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+- **The Honeypot bot**, run by a third party, bans accounts that write in the trap channel.
+- **Moderators** can see reports, deleted messages caught by filters, and Discord's audit log.
+
+## Your choices
+
+- Turn update checks, activity tracking, server location, executor check and Discord status off at any time in Settings.
+- Delete your messages in Discord, leave the server, or ask a moderator to delete a post of yours.
+- Problem reports on GitHub are public. You can edit or delete what you wrote. Please leave out names, sign-ins and private links.
+- Depending on where you live, you may have the right to access, correct or delete data about you, and to complain to a data protection authority. Because the app sends us nothing, this mostly concerns what you wrote in Discord or on GitHub.
+
+## Cookies
+
+The app and this page set no cookies of their own. The Roblox sign-in used by the Account Manager is needed for the feature you asked for. GitHub, Discord and Roblox use cookies on their own websites.
+
+## Children
+
+Follow the age rules of Roblox and Discord. Discord requires at least 13 years, and more in some countries.
+
+## Changes
+
+Changes are published here with a new date. Earlier versions stay visible in this file's history.
