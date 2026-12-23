@@ -1,11 +1,16 @@
-<p align="center"><img src="assets/banner.png" alt="Kryostrap, a Roblox launcher for Windows"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
+    <img src="assets/hero-dark.webp" alt="Kryostrap. The polished Roblox launcher, engineered for privacy, security and performance. Beside the words, the Kryostrap mark stands in the snow as a block of ice.">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/Snowing-sudo/Kryostrap-releases/releases/latest"><strong>Download Kryostrap for Windows 10 and 11</strong></a><br>
   Free · Public beta · No account needed
 </p>
 
-Kryostrap starts Roblox, keeps it up to date and brings its settings together in one window. It has no advertising and collects no usage data.
+Kryostrap starts Roblox, keeps it up to date and brings its settings together in one window. It has no advertising and sends no usage data.
 
 > [!NOTE]
 > Kryostrap is in beta. Keep the standard Roblox launcher installed. You can return to it at any time.
@@ -14,16 +19,30 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 
 | | |
 |---|---|
-| **Performance** | Set a frame rate limit up to 360 FPS and adjust graphics, textures and lighting |
-| **Several accounts** | Launch, watch and close many Roblox windows from one list. Experimental, please read [Limits](#limits) |
+| **Performance** | Set a frame rate limit up to 360 FPS and adjust graphics, textures and lighting, one by one or with a prepared set |
+| **Privacy** | See every service Kryostrap can contact, switch off what you do not need, and delete your personal data in one step |
+| **Several accounts** | Launch, watch and close many Roblox windows from one list, with a notice when an account loses its game. Experimental, please read [Limits](#limits) |
+| **Crashes** | Read in plain words what the report on your PC says, and what to try |
 | **Fast Flags** | Search, edit and compare flags, save profiles, and see which flags Roblox still accepts |
 | **Mods** | Keep your own fonts, sounds, cursors and textures through Roblox updates |
-| **Themes** | Choose a still theme or a moving background that pauses while you play |
+| **Themes** | Choose one of eight still themes, or one of nine moving scenes that pause while you play |
 | **Streamer mode** | Hide account names, pictures and private links while others can see your screen |
 
-<p align="center"><img src="assets/performance.png" width="88%" alt="The Performance page with the frame rate limit, Roblox priority, graphics quality and texture quality"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/performance-light.png">
+    <img src="assets/performance-dark.png" width="88%" alt="The Performance page with the frame rate limit, Roblox priority, graphics quality and texture quality">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/privacy-light.png">
+    <img src="assets/privacy-dark.png" width="88%" alt="The Privacy page. Each service is listed with its purpose, what it learns, its address and when it was last asked">
+  </picture>
+</p>
 <p align="center"><img src="assets/accounts.png" width="88%" alt="The Account Manager with eleven example accounts. Seven are connected, one was disconnected after 20 minutes without input, and three are offline"></p>
 <p align="center"><sub>The accounts in this picture are invented.</sub></p>
+<p align="center"><img src="assets/themes.webp" width="88%" alt="The Home page in nine themes: Winter, Nord, Tokyo Night, Sakura Night, Moonlit Sea, Halloween, Dracula, Gruvbox Dark and Riviera"></p>
 
 ## Requirements
 

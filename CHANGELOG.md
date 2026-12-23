@@ -2,6 +2,31 @@
 
 Every public version of Kryostrap, newest first. All of them are beta releases. The [releases page](https://github.com/Snowing-sudo/Kryostrap-releases/releases) has each file with its SHA-256.
 
+## 0.11.0, 23 December 2026
+
+**New**
+- Privacy page: every service Kryostrap contacts, what it learns, when it was last asked, and a switch where possible. Every other address is blocked
+- Delete personal data: one button ends all saved sign-ins at Roblox and deletes accounts, playing times, recent games and logs
+- A notice when an account loses its game, and only one when several drop together
+- Overview in the Account Manager: how many windows your PC can run, what limits it, memory and playing time for each account
+- Crash details in plain words, with what to try
+- Nine new moving scenes made in Blender, with natural water, fog, clouds and light
+- Best settings and Best for FPS on Home. Both show every change first and can be undone
+
+**Improved**
+- Several windows start faster: no 5 second wait after each one, and no 10 second delay with the Account Manager minimized
+- An account that Roblox is too busy for is asked for again
+- The helper for several windows needs half the processor time
+- Moving themes are smooth at any refresh rate, and text is easier to read in front of them
+
+**Fixed**
+- Roblox starts even when its update fails, and the update is tried again next time
+- A restarted window keeps its number and frame rate
+- Opening the Account Manager no longer moves open games
+- The Account Manager leaves nothing open when it closes
+- Private server codes stay out of the logs in every form
+- The side menu fits low windows
+
 ## 0.10.0, 22 December 2026
 
 **New**

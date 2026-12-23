@@ -1,6 +1,6 @@
 # Privacy
 
-Effective 22 December 2026. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
+Effective 23 December 2026, for version 0.11.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
 
 **In short:** the app has no analytics, advertising, crash reports or accounts of its own. We do not receive data from it.
 
@@ -13,13 +13,17 @@ Kryostrap is published by [Snowing-sudo](https://github.com/Snowing-sudo) on Git
 | Data | Why | How long |
 |---|---|---|
 | Settings, Fast Flags, mods, themes | To work the way you set it up | Until you delete it or uninstall |
-| Saved Roblox sign-ins | Only if you add accounts to the Account Manager. Encrypted with Windows for your Windows user | Until you remove the account or uninstall |
-| Last five games | Only with activity tracking and recent games on | Until you select Forget, or uninstall |
+| Saved Roblox sign-ins | Only if you add accounts to the Account Manager. Encrypted with Windows for your Windows user | Until you remove the account, select **Delete personal data** or uninstall. Removing an account also ends its sign-in at Roblox, and the app tells you if Roblox does not confirm that |
+| Playing time and memory for each account | Only while the Account Manager is open. Shown in its Overview, encrypted, never sent | Details for seven days, totals until you select Clear or Delete personal data, or uninstall |
+| When each service was last contacted | Shown on the Privacy page | Until you select Delete personal data or uninstall |
+| Last five games | Only with activity tracking and recent games on | Until you select Forget or Delete personal data, or uninstall |
 | Logs | To find faults. Sign-in tickets and private server codes are removed first | The newest ones are kept, older ones are deleted |
 
-You can uninstall Kryostrap and keep your settings, or remove everything. Copies you made yourself, such as an exported profile, stay where you put them.
+**Settings → Privacy → Delete personal data** removes accounts, playing times, recent games, private server links and logs in one step and keeps your settings. You can uninstall Kryostrap and keep your settings, or remove everything. Copies you made yourself, such as an exported profile, stay where you put them.
 
 ## Which services the app contacts
+
+**Settings → Privacy** shows the same list with the time of the last contact and a switch wherever one is possible. The app blocks every other address.
 
 Each of them receives your IP address and technical details of the request, as with any website, and handles them under its own policy.
 
@@ -27,7 +31,8 @@ Each of them receives your IP address and technical details of the request, as w
 |---|---|---|
 | Roblox and its download servers | Installing, updating and starting Roblox, and showing games, account names and pictures | The game, and your sign-in if you use the Account Manager |
 | Roblox Developer Forum | Fast Flags are checked | The public list of accepted flags |
-| GitHub | The app opens and update checks are on, or you install an update | New versions |
+| hostedstatus.com, the status page of Roblox | Only when you select Check for problems | Whether Roblox reports a fault |
+| GitHub | The app opens and update checks are on, you install an update, or you choose an emoji style | New versions and the emoji style |
 | ipinfo.io | Only with server location on | The location of the game server. It receives the server's address and, like every service, yours |
 | weao.xyz | Only with the executor check on | The public status of a tool you choose |
 | Discord app on your PC | Only with Discord status on | Shows your game to people who can see your Discord profile |
@@ -37,14 +42,14 @@ Links you open in the app lead to websites with their own policies.
 ## The Discord server
 
 - **Discord** processes everything you post there under its [Privacy Policy](https://discord.com/privacy).
-- **The Kryostrap bot** posts versions and status. It reads which emoji you chose in the notifications channel and gives you the matching role. It does not read your messages, and it stores nothing outside Discord.
+- **The Kryostrap bot** posts versions and status. It reads whether you selected the check mark in the notifications channel and gives you the matching roles, and it gives the Member role to everyone who accepted the rules. It does not read your messages, and it stores nothing outside Discord.
 - **/download** is answered by a small program on Cloudflare. Discord sends it the command together with your public profile. The program uses only the command, keeps nothing and has logging turned off. Cloudflare processes technical data to run the service under its [Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 - **The Honeypot bot**, run by a third party, bans accounts that write in the trap channel.
 - **Moderators** can see reports, deleted messages caught by filters, and Discord's audit log.
 
 ## Your choices
 
-- Turn update checks, activity tracking, server location, executor check and Discord status off at any time in Settings.
+- Turn update checks, names and pictures, the Fast Flag list, activity tracking, server location, executor check and Discord status off at any time in Settings.
 - Delete your messages in Discord, leave the server, or ask a moderator to delete a post of yours.
 - Problem reports on GitHub are public. You can edit or delete what you wrote. Please leave out names, sign-ins and private links.
 - Depending on where you live, you may have the right to access, correct or delete data about you, and to complain to a data protection authority. Because the app sends us nothing, this mostly concerns what you wrote in Discord or on GitHub.
