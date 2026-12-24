@@ -35,6 +35,79 @@ Until now the numbers did not follow this table. On 24 December 2026 every old v
 
 Nothing else about them changed. The files, their addresses and the number inside the program stay as they were released, so Kryostrap v0.17.0.0 still calls itself 0.12.0.
 
+## v1.1.0.0, 25 December 2026
+
+Kryostrap v1.1.0.0 brings a second speed for the macro, made for mid range PCs, moving themes that are drawn again, a much faster executor check and a smaller program. The whole source was searched for faults again. Your settings and saved accounts are kept.
+
+### New
+
+**Macro: High end and Mid range**
+- The Macro page has two speeds to choose from. **High end** is the macro as it was, unchanged, and stays selected
+- **Mid range** works in exactly the same way at 60% of the speed: 630 keys and 432 clicks a second, and up to 960 keys at the start. It is made for a Ryzen 5 5600X with an RTX 2060 and a 144 Hz screen. A speed that is too high for the PC costs frames and makes the game react later
+- The macro stays off until you switch it on. Many games treat macros as cheating and can ban an account for one, so check the rules of your game first
+
+### Improved
+
+**A smaller program**
+- `Kryostrap.exe` is 11.1 MB instead of 14.0 MB. Texts, icons, fonts and controls that nobody ever saw are left out, and one library is replaced by a few lines of code
+- It has less to read at every start, which helps most on a slow PC
+- On a PC that cannot draw the moving themes, nothing of them is loaded any more, and the report about your accounts rests while its window is minimized
+
+**The moving themes are drawn again**
+- **Black Hole** is made new: darker, like space really is, with a fine ring of glowing gas, the light behind it bent around the shadow, and streams of gas that circle faster the closer they are
+- All other moving themes have more detail, better light and calmer, more natural movement. In Tokyo Night you can look into the shops, Skyline runs to the horizon, Winter has sharp mountains, curtains and footprints in the snow, Lava flows between real banks, and the boats in Lagoon and Moonlit Sea are built anew
+- Every scene still repeats without a visible jump
+
+**The executor check answers at once**
+- Refresh asks weao.xyz and Roblox at the same moment and shows the answer right away, usually in less than a second. Before, it asked weao.xyz several times one after another, which could take many seconds
+- While the page is open, it checks every 15 seconds instead of once a minute, and shows the time of the last check to the second
+- "Updated" is only shown when weao.xyz and Roblox agree on the version that is live. If one of them does not answer, the page says so and does not guess
+- When nobody answers, the last result stays, clearly marked as old
+
+**Roblox starts sooner**
+- The search for a new version of Kryostrap no longer holds up the launch. Both happen at the same time
+- A launch no longer waits for an update of Roblox that is loading in the background
+- A message that nobody has read yet no longer holds up the next launch
+
+### Fixed
+
+**Fast Flags**
+- When you scrolled quickly, switches that are on looked off for a moment and then slid back. They now look right from the first moment. Your settings were never changed by this
+- The page did not show it when flags were switched on or off on another page
+- The search box swallowed the space between two words
+- A profile that names the same flag as on and as off is now applied the way its preview shows it
+
+**Starting Roblox**
+- When Kryostrap could not prepare for several windows, Roblox closed the window that was already open without a warning. Kryostrap asks first now
+- In quiet mode, an update of Roblox could close an open game without asking
+- Starting Studio could cancel the repair of a damaged Roblox Player
+- After a crash of Roblox, the next game was not followed until the message about the crash was closed
+- Removing a mod that replaced a file next to the Roblox program deleted that file instead of bringing the original back
+
+**Settings and privacy**
+- A value you were still typing was lost when you closed the window
+- "Undo" for many windows on the Performance page was gone after a visit to another page
+- Cleaning up downloads could delete files that a running update of Roblox still needed
+- When Kryostrap was installed into a folder that already had a folder named Downloads, cleaning up deleted everything in there. Now it only touches files that are its own
+- An update of Kryostrap that finished loading while Roblox was starting stopped that start, and changes that were not saved yet were lost. It waits for the next time now
+- Changes you chose not to keep could come back when another program was using the settings file at that moment
+- The Executor page could show old values after they were changed on another page
+- Settings could not be opened again while Roblox was still installing after Play
+- The Discord switches only worked from the next game on. They now work within seconds
+- The number of your Roblox account could appear in the log. It is hidden now
+- A picture in the Discord status never appeared when a game changed its text every second
+- The icon of an old message could stay next to the clock until the mouse touched it
+
+**Uninstalling**
+- The program file stayed behind when the last message was left open for more than five seconds
+- Uninstalling and starting Roblox at the same moment could get in each other's way
+- Files of other programs with almost the same name in the same folder could be removed as well
+
+### Removed
+
+- The themes Night Race and Desert Night. If you used one of them, you now see Classic, or Light when Windows uses light colors
+- "System default" in the list of themes, because it looked the same as Classic. If you never chose a theme, nothing changes for you
+
 ## v1.0.0.0, 24 December 2026
 
 The first full release. The beta is over.

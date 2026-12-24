@@ -25,11 +25,11 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 | **Games** | See what is popular on Roblox, start a game from the list, and see how long you have played each of your games. Counted on your PC only, off until you turn it on |
 | **Several accounts** | Launch, watch and close many Roblox windows from one list, with a notice when an account loses its game. Experimental, please read [Limits](#limits) |
 | **Long sessions** | Keep the PC awake while Roblox is open, read a night report on every account, and receive a message in your own Discord server when one loses its game |
-| **Macro** | Press the keys you choose while a Roblox window is in front. Off by default. Many games ban accounts for macros, please read [Limits](#limits) |
+| **Macro** | Press the keys you choose while a Roblox window is in front, at a speed for high end or for mid range PCs. Off by default. Many games ban accounts for macros, please read [Limits](#limits) |
 | **Crashes** | Read in plain words what the report on your PC says, and what to try |
 | **Fast Flags** | Search, edit and compare flags, save profiles, and see which flags Roblox still accepts |
 | **Mods** | Keep your own fonts, sounds, cursors and textures through Roblox updates |
-| **Themes** | Choose one of 23 moving scenes that pause while you play, or one of three still themes |
+| **Themes** | Choose one of 21 moving scenes that pause while you play, or one of three still themes |
 | **Streamer mode** | Hide account names, pictures and private links while others can see your screen |
 
 <p align="center">
@@ -46,7 +46,7 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 </p>
 <p align="center"><img src="assets/accounts.png" width="88%" alt="The Account Manager with eleven example accounts. Seven are connected, one was disconnected after 20 minutes without input, and three are offline"></p>
 <p align="center"><sub>The accounts in this picture are invented.</sub></p>
-<p align="center"><img src="assets/themes.webp" width="88%" alt="The Home page in nine themes: Winter, Night Race, Tokyo Night, Sakura Night, Moonlit Sea, Black Hole, Deep Sea, Skyline and Lava"></p>
+<p align="center"><img src="assets/themes.webp" width="88%" alt="The Home page in nine themes: Winter, Rainy Window, Tokyo Night, Sakura Night, Moonlit Sea, Black Hole, Deep Sea, Skyline and Lava"></p>
 
 ## Requirements
 
