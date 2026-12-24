@@ -7,27 +7,29 @@
 
 <p align="center">
   <a href="https://github.com/Snowing-sudo/Kryostrap-releases/releases/latest"><strong>Download Kryostrap for Windows 10 and 11</strong></a><br>
-  Free · Public beta · No account needed
+  Free · No account needed
 </p>
 
 Kryostrap starts Roblox, keeps it up to date and brings its settings together in one window. It has no advertising and sends no usage data.
 
 > [!NOTE]
-> Kryostrap is in beta. Keep the standard Roblox launcher installed. You can return to it at any time.
+> Keep the standard Roblox launcher installed. You can return to it at any time.
 
 ## What you can do
 
 | | |
 |---|---|
 | **Performance** | Set a frame rate limit up to 360 FPS and adjust graphics, textures and lighting, one by one or with a prepared set |
+| **Ping** | See how far away your game server is, and keep the ping steady on Wi-Fi. Both are off until you turn them on |
 | **Privacy** | See every service Kryostrap can contact, switch off what you do not need, and delete your personal data in one step |
+| **Games** | See what is popular on Roblox, start a game from the list, and see how long you have played each of your games. Counted on your PC only, off until you turn it on |
 | **Several accounts** | Launch, watch and close many Roblox windows from one list, with a notice when an account loses its game. Experimental, please read [Limits](#limits) |
 | **Long sessions** | Keep the PC awake while Roblox is open, read a night report on every account, and receive a message in your own Discord server when one loses its game |
 | **Macro** | Press the keys you choose while a Roblox window is in front. Off by default. Many games ban accounts for macros, please read [Limits](#limits) |
 | **Crashes** | Read in plain words what the report on your PC says, and what to try |
 | **Fast Flags** | Search, edit and compare flags, save profiles, and see which flags Roblox still accepts |
 | **Mods** | Keep your own fonts, sounds, cursors and textures through Roblox updates |
-| **Themes** | Choose one of eight still themes, or one of nine moving scenes that pause while you play |
+| **Themes** | Choose one of 23 moving scenes that pause while you play, or one of three still themes |
 | **Streamer mode** | Hide account names, pictures and private links while others can see your screen |
 
 <p align="center">
@@ -44,7 +46,7 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 </p>
 <p align="center"><img src="assets/accounts.png" width="88%" alt="The Account Manager with eleven example accounts. Seven are connected, one was disconnected after 20 minutes without input, and three are offline"></p>
 <p align="center"><sub>The accounts in this picture are invented.</sub></p>
-<p align="center"><img src="assets/themes.webp" width="88%" alt="The Home page in nine themes: Winter, Nord, Tokyo Night, Sakura Night, Moonlit Sea, Halloween, Dracula, Gruvbox Dark and Riviera"></p>
+<p align="center"><img src="assets/themes.webp" width="88%" alt="The Home page in nine themes: Winter, Night Race, Tokyo Night, Sakura Night, Moonlit Sea, Black Hole, Deep Sea, Skyline and Lava"></p>
 
 ## Requirements
 
@@ -56,7 +58,7 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 
 1. Download `Kryostrap.exe` from the [latest release](https://github.com/Snowing-sudo/Kryostrap-releases/releases/latest).
 2. Compare its SHA-256 with the one on the release page. [How to do this](SECURITY.md#checking-a-download)
-3. Open the file. Windows may show a notice because the beta is not signed yet. If the SHA-256 matched, select **More info**, then **Run anyway**.
+3. Open the file. Windows may show a notice because the file is not signed yet. If the SHA-256 matched, select **More info**, then **Run anyway**.
 4. If Windows offers the .NET Desktop Runtime, install it and open Kryostrap again.
 5. Choose a folder and follow the steps.
 6. Press **Play** in Kryostrap, or start a game on the Roblox website as usual. A short guide explains every page and can be skipped.
@@ -87,12 +89,12 @@ If an update does not finish, download the latest version from this page and ope
 | Antivirus reports a threat | Leave the file blocked and [tell us](https://github.com/Snowing-sudo/Kryostrap-releases/issues/new/choose) |
 | Something else | [Report a problem](https://github.com/Snowing-sudo/Kryostrap-releases/issues/new/choose). Please leave out account names and private server links |
 
-**Uninstalling:** Windows Settings → Apps → Kryostrap → Uninstall. This removes the files Kryostrap created and returns Roblox links to the standard launcher.
+**Uninstalling:** Windows Settings → Apps → Kryostrap → Uninstall. This removes Kryostrap and returns Roblox links to the standard launcher. Your settings, mods and logs stay for a later installation, unless you clear **Keep my settings and mods**.
 
 ## Privacy and legal
 
 [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Security](SECURITY.md) · [Licence](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-This page is the only official download. The source code stays private during the beta. Kryostrap builds on [Corestrap](https://github.com/selvoxel/corestrap), formerly Bloxstrap.
+This page is the only official download. The source code is not public. Kryostrap builds on [Corestrap](https://github.com/selvoxel/corestrap), formerly Bloxstrap.
 
 Kryostrap is an independent project. It is not affiliated with, endorsed by or sponsored by Roblox Corporation. Roblox is a trademark of Roblox Corporation.

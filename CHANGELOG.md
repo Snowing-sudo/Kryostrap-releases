@@ -1,8 +1,135 @@
 # Changelog
 
-Every public version of Kryostrap, newest first. All of them are beta releases. The [releases page](https://github.com/Snowing-sudo/Kryostrap-releases/releases) has each file with its SHA-256.
+Every public version of Kryostrap, newest first. The versions before v1.0.0.0 are beta releases. The [releases page](https://github.com/Snowing-sudo/Kryostrap-releases/releases) has each file with its SHA-256.
 
-## 0.12.0, 24 December 2026
+## What the numbers mean
+
+A version always has four numbers, for example v2.3.1.5. The v stands for version.
+
+| Number | Name | Goes up when | Example |
+|---|---|---|---|
+| First (**2**.3.1.5) | Major release | there are significant changes, or old settings no longer fit | v2.3.1.5 → v3.0.0.0 |
+| Second (2.**3**.1.5) | Minor release | new features are added, and everything from before still works | v2.3.1.5 → v2.4.0.0 |
+| Third (2.3.**1**.5) | Patch | bugs are fixed, and nothing new is added | v2.3.1.5 → v2.3.2.0 |
+| Fourth (2.3.1.**5**) | Revision | something small is adjusted, such as a text or a picture | v2.3.1.5 → v2.3.1.6 |
+
+When a number goes up, the ones behind it start again at 0.
+
+### The old versions have new numbers
+
+Until now the numbers did not follow this table. On 24 December 2026 every old version got the number it should have had, oldest first:
+
+| Was | Is now | Why |
+|---|---|---|
+| 0.9.0 | **v0.9.0.0** | The first public beta |
+| 0.9.1 | **v0.10.0.0** | New: Kryostrap updates itself |
+| 0.9.2 | **v0.11.0.0** | New: Check for problems |
+| 0.9.3 | **v0.11.1.0** | Only fixes |
+| 0.9.4 | **v0.12.0.0** | New: Account Manager |
+| 0.9.5 | **v0.13.0.0** | New: all windows in one place, two themes |
+| 0.9.6 | **v0.13.1.0** | Only fixes |
+| 0.9.7 | **v0.14.0.0** | New: Restart returns to the game a window was in |
+| 0.10.0 | **v0.15.0.0** | New: private servers, streamer mode, a light theme |
+| 0.11.0 | **v0.16.0.0** | New: Privacy page, Overview, notices for lost games |
+| 0.12.0 | **v0.17.0.0** | New: Macro page, night report, guide |
+
+Nothing else about them changed. The files, their addresses and the number inside the program stay as they were released, so Kryostrap v0.17.0.0 still calls itself 0.12.0.
+
+## v1.0.0.0, 24 December 2026
+
+The first full release. The beta is over.
+
+### Added
+
+**Games page**
+- **What is popular:** the public charts of Roblox inside Kryostrap: Trending, Most played now, Top earning, and Up and coming. Each game shows its players, its genre, how many people like it, and a Play button
+- **Your playing time:** how long you have played each of your games. It is counted on your PC, stays on your PC, and can be deleted at any time
+- Both are off until you turn them on. The charts are only asked for while the page is open, and a list that arrived is kept for ten minutes. Roblox is asked without your account or anything else about you
+- When Roblox does not answer, the page says so and keeps the last list
+
+**A short notice when you join a server**
+- It shows the game, the city and country of the server, how far away it is, whether the server is public, private or reserved, and how long you have played the game
+- When the server is far away, it says that the ping will be high. The distance decides most of the ping, so joining again can be worth it
+- Off until you turn it on in Activity. Streamer mode hides it
+
+**Steady ping on Wi-Fi**
+- Windows can search for other networks while you play, which makes the ping jump. This switch on the Performance page pauses the search while Roblox is open
+- It uses the function Windows has for this, changes nothing permanently, and is off until you turn it on. With a network cable it has no effect
+
+**Fourteen new moving themes**, each one modeled in 3D for Kryostrap
+- **Black Hole:** a bright disk of gas around a black hole, bent by its own gravity
+- **Rainy Window:** drops run down the glass in front of blurred city lights
+- **Skyline:** a city at night, with lit windows, cars in the streets and red lamps on the masts
+- **Night Race:** racing cars under floodlights, with long trails of light
+- **Koi Pond:** six koi swim their rounds over the stones and under the water lilies, seen from above
+- **Sky Lanterns:** paper lanterns rise over a dark lake
+- **Deep Sea:** glowing jellyfish in deep water
+- **Night Pool:** a pool lit from below, with candles on the water
+- **Fireflies:** a meadow with a swing at dusk
+- **Above the Clouds:** a hot air balloon over the clouds at sunset
+- **Orbit:** the night side of the Earth, shortly before sunrise
+- **Desert Night:** a lit tent between dunes, with sand in the wind
+- **Lava:** a volcano with flowing lava
+- **Lagoon:** a wooden boat in clear, shallow water. This is the second bright moving theme
+
+### Improved
+
+**The nine moving themes from before are made new**
+- Winter, Nord, Tokyo Night, Sakura Night, Moonlit Sea, Halloween, Dracula, Gruvbox Dark and Riviera are modeled and lit again from the start. None of the old pictures is left
+- Every moving theme was reviewed on its own and in motion, and the ones with visible faults were rebuilt before this release
+
+**Moving themes need far less of your PC**
+- On the PC they were measured on, a moving theme now needs between 0.06 and 0.17 % of the processor and between 0.3 and 0.8 % of the graphics card, depending on the scene. In the version before it was 0.8 % and 3.1 %
+- Text, buttons and cards in front of a moving theme are no longer drawn again for every picture. Only the scene itself is
+- Kryostrap now decides itself when the next picture is due and matches it to your screen. The pictures come evenly, and Windows has only about a fifth of the messages to handle for it
+- Calm scenes draw 15 or 20 pictures a second and lively ones 30, depending on how fast something moves in them
+- A moving theme rests after two minutes without mouse or keyboard, while its window is not in front, on battery, and when Windows animations are off. It then needs nothing at all, and goes on at your next input
+
+**Easier to read**
+- Cards, menus and the bar at the bottom are more solid, so no picture shines through a text
+- The buttons to minimize and close a window have a soft shade behind them in front of a scene
+- Text without a card has a stronger color of its own in every theme
+- The side of the menu stays calm in every scene: less snow, no bright lights
+
+**Faster and smaller**
+- The Appearance page opens at once and fills in the pictures of the themes afterwards
+- The icon fonts only contain the icons Kryostrap uses, which saves 3.1 MB
+- The program is about 0.7 MB smaller than the version before, although it has 14 more moving themes
+
+### Fixed
+
+- When the location of a server could not be found, an error message appeared in the middle of the game. Now the notice simply leaves the location out
+- Moving themes stuttered slightly, because their pictures did not come at even intervals
+- Moving themes kept drawing while nobody was at the PC
+- Small text on a card could be hard to read in front of a bright part of a scene
+- The Appearance page stood still for a moment before it opened
+- "Rejoin" in the server history started Roblox directly and stayed connected to it, which Roblox's protection can end a game for. It now starts like every other launch, with your settings for several windows and frame rates
+- "Rejoin" is no longer offered for private servers, where it could not work. Kryostrap does not keep their codes
+- A damaged entry in the list of recent games or of your own programs could keep a page from opening. Only that entry is dropped now
+- A custom launch window you wrote in the editor could be lost when the disk was full or the power failed while it was saved
+- With a full disk, an error message could appear in the middle of a game, only because the list of recent games could not be saved. What Kryostrap writes down in the background is now quiet about it
+- One click on Delete removed a custom launch window for good. Kryostrap asks first now
+- A setting changed in one window could be lost when another window failed to save at the same moment
+- The game activity stayed empty for a whole session when another program, such as an antivirus, held the Roblox log for a moment at the start
+- Messages of a game for your Discord status could stop for a while after Windows corrected its clock
+- The notice on joining a server still appeared after it was switched off while a game was running
+- A click on that notice did nothing when another one had appeared shortly before
+- "Delete personal data" could leave a copy behind when a saved file was damaged at that moment
+- A damaged copy of the list of recent games could stay in the folder after uninstalling, and old logs of installations were never cleaned up
+
+### Security
+
+- Kryostrap only loads libraries that belong to Windows. Before, a harmful file with the name of a Windows library, placed in the same folder as Kryostrap.exe, for example in Downloads, could have run as part of it. No such case is known
+- Every way into Kryostrap was attacked again for this release: links, saved files, themes, updates and answers from the internet, with tens of thousands of harmful inputs. The checks stay part of every build
+- A custom launch window made by somebody else could make Windows open a color file on another computer. Such files are refused now
+- A game could keep the processor busy with very long texts for your Discord status. They are cut short at once now
+- None of the libraries Kryostrap uses has a known vulnerability
+
+### Removed
+
+- Five still themes: Kryostrap, Catppuccin Mocha, GitHub Dark, Binary and Linen. If you used one of them, you now see Classic, or Light when Windows uses light colors. All your other settings stay as they are. Classic, True Black and Light remain
+
+## v0.17.0.0 (was 0.12.0), 24 December 2026
 
 **New**
 - Macro page: presses the keys you choose while a Roblox window is in front. Off by default. Many games treat macros as cheating and can ban an account for one, so check the rules of your game first
@@ -28,7 +155,7 @@ Every public version of Kryostrap, newest first. All of them are beta releases. 
 - A switch on the Privacy page counts at once, also for an Account Manager that is already open
 - A custom launch window from somebody else cannot make Windows contact another computer any more, and importing one only takes its pictures, fonts and texts
 
-## 0.11.0, 23 December 2026
+## v0.16.0.0 (was 0.11.0), 23 December 2026
 
 **New**
 - Privacy page: every service Kryostrap contacts, what it learns, when it was last asked, and a switch where possible. Every other address is blocked
@@ -53,7 +180,7 @@ Every public version of Kryostrap, newest first. All of them are beta releases. 
 - Private server codes stay out of the logs in every form
 - The side menu fits low windows
 
-## 0.10.0, 22 December 2026
+## v0.15.0.0 (was 0.10.0), 22 December 2026
 
 **New**
 - The Account Manager has its own window and stays open when the settings close
@@ -83,7 +210,7 @@ Every public version of Kryostrap, newest first. All of them are beta releases. 
 - Settings survive a power failure
 - More than 30 further corrections
 
-## 0.9.7, 21 December 2026
+## v0.14.0.0 (was 0.9.7), 21 December 2026
 
 - Closed windows release all of their memory, for long sessions
 - The Account Manager shows when a window is no longer in a game, and Restart returns to that game
@@ -95,14 +222,14 @@ Every public version of Kryostrap, newest first. All of them are beta releases. 
 - Clean up includes old Roblox logs
 - Clearer status labels, and the list keeps its scroll position
 
-## 0.9.6, 21 December 2026 (hotfix)
+## v0.13.1.0 (was 0.9.6), 21 December 2026 (hotfix)
 
 - Names, pictures and status work for windows opened outside Kryostrap
 - The Account Manager opens quickly with very large Roblox logs
 - Restart and Stop all ask before they end a game
 - Shortcuts show the current logo after an update
 
-## 0.9.5, 21 December 2026
+## v0.13.0.0 (was 0.9.5), 21 December 2026
 
 - Accounts, other Roblox windows, frame rates, Restart and Close in one place
 - Running games are never closed or restarted automatically
@@ -111,20 +238,20 @@ Every public version of Kryostrap, newest first. All of them are beta releases. 
 - New windows wait while the PC is low on memory
 - Better contrast in every theme, and two new ones: True Black and Linen
 
-## 0.9.4, 20 December 2026
+## v0.12.0.0 (was 0.9.4), 20 December 2026
 
 - Account Manager: several accounts, started one after another, with name, picture and status
 - Auto-relaunch, memory guard and window arrangement
 - Accounts are added with Roblox Quick Sign-In, so passwords are only entered on Roblox's own page
 - Saved sign-ins are encrypted with Windows and removed when Kryostrap is uninstalled
 
-## 0.9.3, 20 December 2026
+## v0.11.1.0 (was 0.9.3), 20 December 2026
 
 - Copied error details stay available after Kryostrap closes
 - An update that cannot restart Kryostrap explains what to do
 - Turning Roblox links back on includes Roblox Studio
 
-## 0.9.2, 20 December 2026
+## v0.11.0.0 (was 0.9.2), 20 December 2026
 
 - Check for problems on the Home page
 - Roblox links can stay with another launcher
@@ -132,12 +259,12 @@ Every public version of Kryostrap, newest first. All of them are beta releases. 
 - Updates wait until the previous version is closed
 - A frame rate limit that could not be applied is reported
 
-## 0.9.1, 20 December 2026
+## v0.10.0.0 (was 0.9.1), 20 December 2026
 
 - Kryostrap offers new versions and installs them after you agree
 - Interrupted installations and updates recover on their own
 - Stalled downloads end with a clear message
 
-## 0.9.0, 20 December 2026
+## v0.9.0.0, 20 December 2026
 
 - First public beta: frame rate limit up to 360 FPS, graphics settings, Fast Flag profiles, mods, six themes, nine moving backgrounds and experimental multi-instance

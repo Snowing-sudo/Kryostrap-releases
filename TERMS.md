@@ -3,7 +3,7 @@
 Effective 24 December 2026. These terms explain what to expect from Kryostrap. They do not limit rights the law gives you.
 
 1. **Licence.** Kryostrap is free to use. The [MIT licence](LICENSE) applies to it, and the [third-party notices](THIRD_PARTY_NOTICES.md) apply to the parts made by others.
-2. **Beta.** Features can change, and faults can occur. The software is provided as it is, without warranty, as the licence states.
+2. **No warranty.** Features can change, and faults can occur. The software is provided as it is, without warranty, as the licence states.
 3. **Roblox.** Kryostrap is independent of Roblox Corporation. Roblox's own terms apply when you play. They can restrict multiple windows, macros, Fast Flags or modified files, and single games have rules of their own. Roblox or a game can act against an account. Kryostrap cannot protect you from that.
 4. **Experimental features** are off by default. Each explains its risk before you turn it on.
 5. **Your accounts.** Only add accounts you may use. Everyone who can use your Windows user can also open the accounts saved there.
