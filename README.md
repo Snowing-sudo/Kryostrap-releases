@@ -22,6 +22,8 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 | **Performance** | Set a frame rate limit up to 360 FPS and adjust graphics, textures and lighting, one by one or with a prepared set |
 | **Privacy** | See every service Kryostrap can contact, switch off what you do not need, and delete your personal data in one step |
 | **Several accounts** | Launch, watch and close many Roblox windows from one list, with a notice when an account loses its game. Experimental, please read [Limits](#limits) |
+| **Long sessions** | Keep the PC awake while Roblox is open, read a night report on every account, and receive a message in your own Discord server when one loses its game |
+| **Macro** | Press the keys you choose while a Roblox window is in front. Off by default. Many games ban accounts for macros, please read [Limits](#limits) |
 | **Crashes** | Read in plain words what the report on your PC says, and what to try |
 | **Fast Flags** | Search, edit and compare flags, save profiles, and see which flags Roblox still accepts |
 | **Mods** | Keep your own fonts, sounds, cursors and textures through Roblox updates |
@@ -57,7 +59,7 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 3. Open the file. Windows may show a notice because the beta is not signed yet. If the SHA-256 matched, select **More info**, then **Run anyway**.
 4. If Windows offers the .NET Desktop Runtime, install it and open Kryostrap again.
 5. Choose a folder and follow the steps.
-6. Press **Play** in Kryostrap, or start a game on the Roblox website as usual.
+6. Press **Play** in Kryostrap, or start a game on the Roblox website as usual. A short guide explains every page and can be skipped.
 
 Coming from another launcher? **Settings → General** imports your Fast Flags and mods.
 
@@ -70,6 +72,8 @@ If an update does not finish, download the latest version from this page and ope
 ## Limits
 
 - Roblox does not permit running several windows at once and may act against accounts that use it. The Account Manager and multi-instance are therefore experimental and off by default.
+- Many games treat macros as cheating and can remove or ban an account for using one. Check the rules of your game before you turn the macro on.
+- The night report and the messages in Discord need the Account Manager to be open.
 - Roblox decides which Fast Flags and frame rates take effect. Its own menu stops at 240 FPS.
 - The file is not signed yet.
 - New texts appear in English first.

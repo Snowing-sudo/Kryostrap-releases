@@ -2,6 +2,32 @@
 
 Every public version of Kryostrap, newest first. All of them are beta releases. The [releases page](https://github.com/Snowing-sudo/Kryostrap-releases/releases) has each file with its SHA-256.
 
+## 0.12.0, 24 December 2026
+
+**New**
+- Macro page: presses the keys you choose while a Roblox window is in front. Off by default. Many games treat macros as cheating and can ban an account for one, so check the rules of your game first
+- Night report in the Account Manager: which accounts stayed in their games, and when and why the others did not
+- Discord messages: Kryostrap writes to your own Discord server when an account loses its game. Off by default, set up in five steps, never with an account name
+- Notes for each account, also found by the filter. Off by default
+- The PC stays awake while a Roblox window is open. The screen can still turn off
+- A notice when Windows waits for a restart that would close every game
+- When Roblox itself reports a problem, Kryostrap tells you as you start a game
+- A short guide through every page after the first installation. It can be skipped, and General starts it again
+
+**Improved**
+- With the processor at its limit, the next account waits up to 30 seconds longer, so the open games keep running smoothly
+- The Privacy page lists the new connections, each with a switch, and Delete personal data covers the new data
+- An account that is kicked for being idle, or that joins a game on another device, is noticed again. Roblox writes this differently now, and Kryostrap took it for leaving
+- The Performance page undoes "Fill in" completely, also values you set yourself on the Fast Flags page
+- Streamer mode stays on when the settings cannot be saved, and an account name no longer appears in Discord if you turn it on while a game loads
+- The executor check stops as soon as you leave its page
+- Home shows the right state of Roblox while you keep your own version of Roblox Studio
+- Pictures, server location and notices always belong to the game you are in
+- Fast Flags with negative numbers work with every Windows language
+- Persian, Indonesian, Danish, Filipino and Hindi: leftover names and cut-off texts corrected
+- A switch on the Privacy page counts at once, also for an Account Manager that is already open
+- A custom launch window from somebody else cannot make Windows contact another computer any more, and importing one only takes its pictures, fonts and texts
+
 ## 0.11.0, 23 December 2026
 
 **New**

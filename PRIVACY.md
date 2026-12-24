@@ -1,6 +1,6 @@
 # Privacy
 
-Effective 23 December 2026, for version 0.11.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
+Effective 24 December 2026, for version 0.12.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
 
 **In short:** the app has no analytics, advertising, crash reports or accounts of its own. We do not receive data from it.
 
@@ -14,12 +14,18 @@ Kryostrap is published by [Snowing-sudo](https://github.com/Snowing-sudo) on Git
 |---|---|---|
 | Settings, Fast Flags, mods, themes | To work the way you set it up | Until you delete it or uninstall |
 | Saved Roblox sign-ins | Only if you add accounts to the Account Manager. Encrypted with Windows for your Windows user | Until you remove the account, select **Delete personal data** or uninstall. Removing an account also ends its sign-in at Roblox, and the app tells you if Roblox does not confirm that |
-| Playing time and memory for each account | Only while the Account Manager is open. Shown in its Overview, encrypted, never sent | Details for seven days, totals until you select Clear or Delete personal data, or uninstall |
+| Playing time and memory for each account | Only while the Account Manager is open. Shown in its Overview, encrypted, never sent | Details for seven days, and the times and reasons of lost games for twelve hours. What is older is removed the next time an account plays. Totals until you select Clear or Delete personal data, or uninstall |
+| Notes about your accounts | Only if you turn on Notes. Encrypted, never sent | Until you remove the note or the account, select Delete personal data or uninstall |
+| The link for Discord messages | Only if you set them up. Encrypted, and never shown again | Until you remove it, select Delete personal data or uninstall |
 | When each service was last contacted | Shown on the Privacy page | Until you select Delete personal data or uninstall |
 | Last five games | Only with activity tracking and recent games on | Until you select Forget or Delete personal data, or uninstall |
 | Logs | To find faults. Sign-in tickets and private server codes are removed first | The newest ones are kept, older ones are deleted |
 
-**Settings → Privacy → Delete personal data** removes accounts, playing times, recent games, private server links and logs in one step and keeps your settings. You can uninstall Kryostrap and keep your settings, or remove everything. Copies you made yourself, such as an exported profile, stay where you put them.
+**Settings → Privacy → Delete personal data** removes accounts, notes, playing times, recent games, private server links, the link for Discord messages and logs in one step and keeps your settings. You can uninstall Kryostrap and keep your settings, or remove everything. Copies you made yourself, such as an exported profile, stay where you put them.
+
+## The macro
+
+The Macro page is off until you turn it on. It checks whether the activation key, F10 and the keys it presses are down, and which window is in front. It records and sends nothing.
 
 ## Which services the app contacts
 
@@ -31,10 +37,11 @@ Each of them receives your IP address and technical details of the request, as w
 |---|---|---|
 | Roblox and its download servers | Installing, updating and starting Roblox, and showing games, account names and pictures | The game, and your sign-in if you use the Account Manager |
 | Roblox Developer Forum | Fast Flags are checked | The public list of accepted flags |
-| hostedstatus.com, the status page of Roblox | Only when you select Check for problems | Whether Roblox reports a fault |
+| hostedstatus.com, the status page of Roblox | You start a game, or select Check for problems | Whether Roblox reports a fault |
 | GitHub | The app opens and update checks are on, you install an update, or you choose an emoji style | New versions and the emoji style |
 | ipinfo.io | Only with server location on | The location of the game server. It receives the server's address and, like every service, yours |
 | weao.xyz | Only with the executor check on | The public status of a tool you choose |
+| Discord, through a link you created | Only with Discord messages on, when an account loses its game | A message in your own server: how many accounts, their numbers in the list and the reason. Never a name |
 | Discord app on your PC | Only with Discord status on | Shows your game to people who can see your Discord profile |
 
 Links you open in the app lead to websites with their own policies.
@@ -49,7 +56,7 @@ Links you open in the app lead to websites with their own policies.
 
 ## Your choices
 
-- Turn update checks, names and pictures, the Fast Flag list, activity tracking, server location, executor check and Discord status off at any time in Settings.
+- Turn update checks, names and pictures, the Fast Flag list, the Roblox status, Discord messages, activity tracking, server location, executor check and Discord status off at any time in Settings.
 - Delete your messages in Discord, leave the server, or ask a moderator to delete a post of yours.
 - Problem reports on GitHub are public. You can edit or delete what you wrote. Please leave out names, sign-ins and private links.
 - Depending on where you live, you may have the right to access, correct or delete data about you, and to complain to a data protection authority. Because the app sends us nothing, this mostly concerns what you wrote in Discord or on GitHub.
