@@ -1,6 +1,6 @@
 # Privacy
 
-Effective 24 December 2026, for version v1.0.0.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
+Effective 27 December 2026, for version v1.2.0.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
 
 **In short:** the app has no analytics, advertising, crash reports or accounts of its own. We do not receive data from it.
 
@@ -13,7 +13,7 @@ Kryostrap is published by [Snowing-sudo](https://github.com/Snowing-sudo) on Git
 | Data | Why | How long |
 |---|---|---|
 | Settings, Fast Flags, mods, themes | To work the way you set it up | Until you delete it, or uninstall without **Keep my settings and mods** |
-| Saved Roblox sign-ins | Only if you add accounts to the Account Manager. Encrypted with Windows for your Windows user | Until you remove the account, select **Delete personal data** or uninstall. Removing an account also ends its sign-in at Roblox, unless its game is still open, and the app tells you if Roblox does not confirm that |
+| Saved Roblox sign-ins | Only if you add accounts to the Account Manager. Encrypted with Windows for your Windows user | Until you remove the account, select **Delete personal data** or uninstall. Removing an account, or signing in to it again, also ends the old sign-in at Roblox, unless its game is still open, and the app tells you if Roblox does not confirm that |
 | Playing time and memory for each account | Only while the Account Manager is open. Shown in its Overview, encrypted, never sent | Details for seven days, and the times and reasons of lost games for twelve hours. What is older is removed the next time an account plays. Totals until you select Clear or Delete personal data, or uninstall |
 | Notes about your accounts | Only if you turn on Notes. Encrypted, never sent | Until you remove the note or the account, select Delete personal data or uninstall |
 | The link for Discord messages | Only if you set them up. Encrypted, and never shown again | Until you remove it, select Delete personal data or uninstall |
@@ -51,7 +51,7 @@ Links you open in the app lead to websites with their own policies.
 
 - **Discord** processes everything you post there under its [Privacy Policy](https://discord.com/privacy).
 - **The Kryostrap bot** posts versions and status. It reads whether you selected the check mark in the notifications channel and gives you the matching roles, and it gives the Member role to everyone who accepted the rules. It does not read your messages, and it stores nothing outside Discord.
-- **/download** is answered by a small program on Cloudflare. Discord sends it the command together with your public profile. The program uses only the command, keeps nothing and has logging turned off. Cloudflare processes technical data to run the service under its [Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+- **/download** is answered by a small program on Cloudflare. Discord sends it the command together with your public profile. The program uses only the command, keeps nothing and has logging turned off. The same program writes the live status into the uptime channel and answers **/unban**, which only the owner can use, to look up who is banned and to lift a ban. Cloudflare processes technical data to run the service under its [Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 - **The Honeypot bot**, run by a third party, bans accounts that write in the trap channel.
 - **Moderators** can see reports, deleted messages caught by filters, and Discord's audit log.
 

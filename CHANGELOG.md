@@ -35,6 +35,106 @@ Until now the numbers did not follow this table. On 24 December 2026 every old v
 
 Nothing else about them changed. The files, their addresses and the number inside the program stay as they were released, so Kryostrap v0.17.0.0 still calls itself 0.12.0.
 
+## v1.2.0.0, 27 December 2026
+
+Kryostrap v1.2.0.0 is much simpler to use. The windows are arranged anew, so that what most people need comes first and everything else is one click away. No setting was removed. The whole source was also searched for faults, from the first start to uninstalling, and more than a hundred are fixed. Your settings and saved accounts are kept.
+
+### New
+
+**A simpler design**
+- **Home** has one large button that starts Roblox, and below it the two setups that take one click
+- **The menu** shows six pages: Home, Games, Performance, Appearance, Privacy and General. Launch, Fast Flags, Mods, Activity, Shortcuts, Executor, Macro and Experimental are now under **More tools**
+- **Every page** starts with the settings most people need. The others are under **More options**, and longer explanations open with the small **i** beside a setting
+- **Saving:** the bar at the bottom appears when you change something. It can save, save and play, or undo
+- **Search** finds every setting, also the ones that are folded away, and opens the right place. It no longer minds a hyphen, so "wifi" finds Wi-Fi
+- Warnings stay where they were: what can cost you an account, and what leaves your PC, is still said before you switch it on
+- The installer, the start menu, the Account Manager, the messages and About follow the same design
+- An empty page says what is missing and which button to press
+
+**Easier for everyone**
+- Enter and Escape work in every message. Escape always gives the answer that changes nothing
+- The Tab key and screen readers reach every control by its name, and skip what is folded away. A screen reader also says what pressing a button led to
+- Windows in Arabic and Hebrew are arranged from right to left throughout
+- Buttons that were always English use the translations that exist, in 29 languages
+
+### Fixed
+
+**Starting Roblox**
+- With several windows allowed, a second Roblox window that was started without a game link closed at once
+- **Repair** did nothing while a Roblox version was picked by hand
+- A start could wait behind a background update that had only just begun
+- A Roblox update that was finished could be reported as failed because of WebView2, a part of Windows
+- Closing a loading window of your own did not cancel the start
+- "No" to the question whether to go on continued anyway
+
+**Account Manager**
+- After an evening without internet, accounts were not opened again for the rest of the night
+- A restart left an account closed when Roblox took long to close
+- Start did nothing when a wrong number was hidden in the closed settings. It says so now
+- Kryostrap lets go of every running game sooner, also when Windows refuses to answer, so that it never disturbs Roblox
+- Old warnings stayed after everything worked again
+- With more than 100 accounts, some pictures were missing
+- Nobody could sign in while the clock of the PC was minutes ahead
+- Clearing the box for the game did not clear the game
+
+**Macro**
+- It pressed the wrong button when Windows swaps the mouse buttons for the left hand
+- **Reset** also turned off two switches that it did not name
+- The page could show a setting that was never saved
+- The macro of a copy that is not installed did not start while a newer version was on offer
+
+**Settings**
+- **Undo** for the two setups on Home was gone after Play or after closing the window, and it took back what you had changed since then
+- A setup also saved changes you had made on other pages. It tells you before
+- Closing the window while files were copied or deleted stopped that halfway. It asks first now
+- Roblox links could stay with Kryostrap although saving had failed
+- A long list of flags or a long error pushed the buttons off the screen
+- A value you were still typing was lost when you closed the window from the taskbar
+- Undo under **Changed settings** could replace a newer choice of yours
+- A flag or a list with a mistake threw away everything you had typed
+- A link that Windows cannot open, or a shortcut it will not delete, closed the whole window
+- Opening the settings a second time did nothing after the language was changed
+- Home called Fast Flags ignored that Roblox does accept
+- Looking at Appearance could choose a loading window by itself
+- Text over a moving theme was slightly blurred at 125 and 150%
+- From the 51st game on, the Games page showed no pictures
+- The window forgot that it was maximized, and could open outside the screen
+- The installer waits five seconds at most for its search for updates, no longer 30
+
+**Mods, shortcuts and language**
+- Removing a mod could delete a file of Roblox. The original comes back now
+- A mod copied by a cancelled start stayed after you removed it
+- Saving an emoji style that was already in place removed it
+- A full disk could leave half a font, or cost you the one you had
+- A damaged font file stopped every start of Roblox
+- An import that breaks off takes its files back
+- A desktop shortcut that points nowhere is replaced, and one made in another language is found
+- Windows in Chinese, Mexican Spanish or European Portuguese got English although a translation exists
+
+**Activity and Discord**
+- The game history showed only an error without names and pictures
+- Rejoin was offered for servers that nobody can return to
+- Discord showed no game when the internet was away at the start
+- Steady ping on Wi-Fi stopped working after the Wi-Fi service of Windows was restarted
+- The executor page asked every 15 seconds although its window was minimized. It rests now
+
+**Privacy and uninstalling**
+- Signing in again, or giving up a sign-in, now ends the old one at Roblox too
+- After **Delete personal data**, the time of a contact could appear again
+- Copied error details could contain the code of a private server, and the file for problem reports your games and playing times
+- Error windows showed the name of your Windows user in streamer mode
+- The log could keep the number of your account when Roblox changes the form of its own log
+- The uninstaller says before that saved accounts are deleted, and removes its last logs and unfinished files as well
+- A quiet uninstall closed a running game without asking. It never does that now
+
+### Good to know
+
+- If you are looking for a page, open **More tools** or type its name in the search. Links and shortcuts still lead to the right place
+- Roblox does not permit several windows at once and may act against accounts that use them. The Account Manager and multi-instance stay experimental and off by default
+- Many games treat macros as cheating and can ban an account for one. The macro stays off until you switch it on
+- The file is not signed yet, so Windows may show a notice
+- New texts are available in English first
+
 ## v1.1.0.0, 25 December 2026
 
 Kryostrap v1.1.0.0 brings a second speed for the macro, made for mid range PCs, moving themes that are drawn again, a much faster executor check and a smaller program. The whole source was searched for faults again. Your settings and saved accounts are kept.

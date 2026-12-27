@@ -10,7 +10,7 @@
   Free · No account needed
 </p>
 
-Kryostrap starts Roblox, keeps it up to date and brings its settings together in one window. It has no advertising and sends no usage data.
+Kryostrap starts Roblox, keeps it up to date and brings its settings together in one simple window. What most people need is in front, and everything else is one click away. It has no advertising and sends no usage data.
 
 > [!NOTE]
 > Keep the standard Roblox launcher installed. You can return to it at any time.
@@ -35,13 +35,13 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/performance-light.png">
-    <img src="assets/performance-dark.png" width="88%" alt="The Performance page with the frame rate limit, Roblox priority, graphics quality and texture quality">
+    <img src="assets/performance-dark.png" width="88%" alt="The Performance page with the frame rate limit, graphics quality and texture quality. Everything else is under More options">
   </picture>
 </p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/privacy-light.png">
-    <img src="assets/privacy-dark.png" width="88%" alt="The Privacy page. Each service is listed with its purpose, what it learns, its address and when it was last asked">
+    <img src="assets/privacy-dark.png" width="88%" alt="The Privacy page. Each service is listed with its purpose and its switch. What it learns, its address and when it was last asked open with the small i beside it">
   </picture>
 </p>
 <p align="center"><img src="assets/accounts.png" width="88%" alt="The Account Manager with eleven example accounts. Seven are connected, one was disconnected after 20 minutes without input, and three are offline"></p>
@@ -85,7 +85,7 @@ If an update does not finish, download the latest version from this page and ope
 | Problem | What helps |
 |---|---|
 | Roblox does not start | **Settings → Home → Check for problems** |
-| Roblox links open another launcher | **Settings → Launch**, turn on **Open Roblox links with Kryostrap** |
+| Roblox links open another launcher | **Settings → More tools → Launch**, turn on **Open Roblox links with Kryostrap** |
 | Antivirus reports a threat | Leave the file blocked and [tell us](https://github.com/Snowing-sudo/Kryostrap-releases/issues/new/choose) |
 | Something else | [Report a problem](https://github.com/Snowing-sudo/Kryostrap-releases/issues/new/choose). Please leave out account names and private server links |
 
