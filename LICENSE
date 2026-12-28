@@ -1,16 +1,25 @@
-MIT License
+Kryostrap licence
 
-Copyright (c) 2022 pizzaboxer
+Copyright (c) 2026 Snowing-sudo. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may download, install and use Kryostrap free of charge.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Without written permission you may not
+- copy, change, publish, share or sell Kryostrap or its own parts, under its
+  own name or another one. Its own parts are what was made for Kryostrap: its
+  code, design, themes, pictures and texts;
+- take its own parts out of the program, or turn the program back into source
+  code, except where the law allows it regardless of this licence.
+
+To share Kryostrap, share the link to its official download page.
+
+This licence applies from version 1.3.0.0. Earlier versions keep the licence
+they were published with.
+
+Kryostrap contains parts made by others, among them Corestrap (formerly
+Bloxstrap), Copyright (c) 2022 pizzaboxer, under the MIT License. Those parts
+keep their own licences, which are all in THIRD_PARTY_NOTICES.md. Nothing in
+this licence limits the rights they give you.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

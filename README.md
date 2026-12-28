@@ -24,10 +24,10 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 | **Privacy** | See every service Kryostrap can contact, switch off what you do not need, and delete your personal data in one step |
 | **Games** | See what is popular on Roblox, start a game from the list, and see how long you have played each of your games. Counted on your PC only, off until you turn it on |
 | **Several accounts** | Launch, watch and close many Roblox windows from one list, with a notice when an account loses its game. Experimental, please read [Limits](#limits) |
-| **Long sessions** | Keep the PC awake while Roblox is open, read a night report on every account, and receive a message in your own Discord server when one loses its game |
+| **Long sessions** | Keep the PC awake while Roblox is open, get a reminder before Roblox ends an idle game, read a night report on every account, and receive a message in your own Discord server when one loses its game |
 | **Macro** | Press the keys you choose while a Roblox window is in front, at a speed for high end or for mid range PCs. Off by default. Many games ban accounts for macros, please read [Limits](#limits) |
 | **Crashes** | Read in plain words what the report on your PC says, and what to try |
-| **Fast Flags** | Search, edit and compare flags, save profiles, and see which flags Roblox still accepts |
+| **Fast Flags** | Use ready-made switches, search every flag Roblox publishes, keep profiles and backups, and see which flags Roblox still accepts. Roblox Studio can have its own list |
 | **Mods** | Keep your own fonts, sounds, cursors and textures through Roblox updates |
 | **Themes** | Choose one of 21 moving scenes that pause while you play, or one of three still themes |
 | **Streamer mode** | Hide account names, pictures and private links while others can see your screen |
@@ -42,6 +42,12 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/privacy-light.png">
     <img src="assets/privacy-dark.png" width="88%" alt="The Privacy page. Each service is listed with its purpose and its switch. What it learns, its address and when it was last asked open with the small i beside it">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/fast-flags-light.png">
+    <img src="assets/fast-flags-dark.png" width="88%" alt="The Fast Flags page. Kryostrap's switches are at the top, and the list below says which flags Roblox accepts and which it ignores">
   </picture>
 </p>
 <p align="center"><img src="assets/accounts.png" width="88%" alt="The Account Manager with eleven example accounts. Seven are connected, one was disconnected after 20 minutes without input, and three are offline"></p>

@@ -5,6 +5,7 @@ Kryostrap is based on the projects below. Update this file whenever code is copi
 | Project | Used for | Licence and copyright |
 |---|---|---|
 | [Corestrap, formerly Bloxstrap](https://github.com/selvoxel/corestrap) | The base of Kryostrap | MIT, Copyright (c) 2022 pizzaboxer |
+| [KittyStrap](https://github.com/Anonymouscoderman/KittyStrap), based on Froststrap, Fishstrap and Bloxstrap | Flags and values of the ready-made switches and packs. The packs are by 5070, Mahorga, Obsurd, Unterial, Scroom and Stoof | MIT, Copyright (c) 2025 Froststrap, Copyright (c) 2025 returnrqt, Copyright (c) 2022 pizzaboxer |
 | [WPF UI](https://github.com/lepoco/wpfui) | User interface controls | MIT, Copyright (c) 2021-2022 Leszek Pomianowski and WPF UI Contributors |
 | [Fluent System Icons](https://github.com/microsoft/fluentui-system-icons) | Interface icons, also in messages | MIT, Copyright (c) Microsoft Corporation |
 | [Fira Code](https://github.com/tonsky/FiraCode) | Code font inside WPF UI | SIL Open Font License 1.1, Copyright (c) 2014-2020 The Fira Code Project Authors |

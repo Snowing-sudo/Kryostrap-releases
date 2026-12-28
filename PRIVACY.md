@@ -1,6 +1,6 @@
 # Privacy
 
-Effective 27 December 2026, for version v1.2.0.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
+Effective 28 December 2026, for version v1.3.0.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
 
 **In short:** the app has no analytics, advertising, crash reports or accounts of its own. We do not receive data from it.
 
@@ -27,6 +27,10 @@ Kryostrap is published by [Snowing-sudo](https://github.com/Snowing-sudo) on Git
 
 The Macro page is off until you turn it on. It checks whether the activation key, F10 and the keys it presses are down, and which window is in front. It records and sends nothing.
 
+## The idle reminder
+
+It is off until you turn it on. It checks which Roblox window is in front and when the mouse or keyboard was last used, not which keys you press. It records and sends nothing.
+
 ## Which services the app contacts
 
 **Settings → Privacy** shows the same list with the time of the last contact and a switch wherever one is possible. The app blocks every other address.
@@ -38,6 +42,7 @@ Each of them receives your IP address and technical details of the request, as w
 | Roblox and its download servers | Installing, updating and starting Roblox, and showing games, account names and pictures | The game, and your sign-in if you use the Account Manager |
 | Roblox charts | Only after you turn them on, while the Games page is open. A list that arrived is kept for ten minutes | The public lists of popular games. The request contains a new random number each time, and nothing about you or your account |
 | Roblox Developer Forum | Fast Flags are checked | The public list of accepted flags |
+| Roblox's own flag lists | Only when you ask for every flag on the Fast Flags page | The names and values Roblox publishes. The request contains nothing about you |
 | hostedstatus.com, the status page of Roblox | You start a game, or select Check for problems | Whether Roblox reports a fault |
 | GitHub | The app opens and update checks are on, you install an update, or you choose an emoji style | New versions and the emoji style |
 | ipinfo.io | Only with the server notice on | The location of the game server and how far it is from you. It receives the server's address and, like every service, yours |

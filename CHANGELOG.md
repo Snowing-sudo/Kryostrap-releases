@@ -35,6 +35,57 @@ Until now the numbers did not follow this table. On 24 December 2026 every old v
 
 Nothing else about them changed. The files, their addresses and the number inside the program stay as they were released, so Kryostrap v0.17.0.0 still calls itself 0.12.0.
 
+## v1.3.0.0, 28 December 2026
+
+Kryostrap v1.3.0.0 is about Fast Flags: every flag Roblox publishes, ready-made switches, and a list of its own for Roblox Studio. Roblox also starts sooner. Your settings, flags, profiles and saved accounts are kept.
+
+### New
+
+**Fast Flags**
+- **Kryostrap's switches:** 71 ready-made settings and 10 packs in a window of their own, with a search and one step back. What Roblox accepts in a game is at the top, and every setting says what Roblox does with it
+- **Every flag Roblox publishes:** about 30,000 for the Player and Studio, with the value Roblox sets. They come from Roblox itself, and only when you ask for them
+- **Studio can have its own list.** Kryostrap remembers what it wrote for Studio, so it can put earlier values back and leaves your own changes alone
+- **Areas, filters, stars and sorting.** All flags that are shown can be switched, starred, removed or reset at once
+- **Undo and redo** for the last 50 changes, separately for the Player and Studio
+- **Backups** before an import, a profile or a removal. The last five are in the list of profiles
+- **Flags for some places only:** a new flag can be limited to places or data centers by their IDs. This is meant for Studio, the Player ignores it
+
+**Activity**
+- **Idle reminder:** a notice before Roblox ends a game nobody has touched for 20 minutes, for every open window. It presses nothing for you. Off until you turn it on
+- **Keep the PC awake** while Roblox is open. Off until you turn it on
+
+**Updates and languages**
+- **Check for updates** on the General page, with progress and what is new
+- The new texts are available in 34 more languages. A program translated them, so corrections are welcome
+
+### Improved
+
+- **Roblox starts sooner.** When there is nothing to download, Kryostrap no longer asks the download servers first. On a network that blocks them, this wait was several seconds
+- When Roblox's first address stays silent, the second one is asked after 3 seconds instead of 15
+- A flag on Roblox's list is called "Accepted" instead of "Works", because what it does in a game cannot be seen from outside
+- Flags that get in each other's way, or have a value Roblox does not know, say so
+- An import names the entries it could not take, and also takes profiles and backups
+- A profile is only replaced after a question
+- An update of Kryostrap is only opened if the file really is the version it says it is. Downloads that break off are tried again
+- If an update is cut off, for example by a power failure, the installed version comes back
+
+### Fixed
+
+- Trouble with a custom font could keep your Fast Flags from reaching Roblox
+- The macro could start again in the middle of a game after a background update of Roblox, although you had stopped it
+- After a pinned Roblox version was cleared, it could start once more
+- Removing an account while its game was just being opened again ended the sign-in of that game
+- A comment or a comma too many in a flag file edited by hand no longer costs the other flags
+- Uninstalling goes on when the flag file of Studio is damaged, and says which file still has flags
+
+### Good to know
+
+- **Roblox decides which Fast Flags work in a game**, and it accepts very few. The others are ignored by the Player, and Kryostrap says so for each one. Studio takes them all
+- Kryostrap has a new [licence](https://github.com/Snowing-sudo/Kryostrap-releases/blob/main/LICENSE). It stays free to use, but its own code, design and themes may not be copied or passed on under another name. Parts made by others keep their licences
+- Roblox does not permit several windows at once and may act against accounts that use them. The Account Manager and multi-instance stay experimental and off by default
+- Many games treat macros as cheating and can ban an account for one. The macro stays off until you switch it on
+- The file is not signed yet, so Windows may show a notice
+
 ## v1.2.0.0, 27 December 2026
 
 Kryostrap v1.2.0.0 is much simpler to use. The windows are arranged anew, so that what most people need comes first and everything else is one click away. No setting was removed. The whole source was also searched for faults, from the first start to uninstalling, and more than a hundred are fixed. Your settings and saved accounts are kept.
