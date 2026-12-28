@@ -35,6 +35,19 @@ Until now the numbers did not follow this table. On 24 December 2026 every old v
 
 Nothing else about them changed. The files, their addresses and the number inside the program stay as they were released, so Kryostrap v0.17.0.0 still calls itself 0.12.0.
 
+## v1.3.1.0, 28 December 2026
+
+Kryostrap v1.3.1.0 fixes four faults that one more search found. Nothing else changes, and your settings, flags, profiles and saved accounts are kept.
+
+### Fixed
+
+- **Turkish PCs:** Kryostrap's own log could still contain the number of your Roblox account. It is hidden there now, as on every other PC. The log stays on your PC unless you share it
+- **Arabic and Persian PCs:** a damaged date in a saved file could close Kryostrap when you opened the Games page
+- A damaged or manipulated theme file (.zip) could close Kryostrap. It is refused with a message now
+- Kryostrap opens Explorer and the other parts of Windows it needs from the Windows folder only. A file with the same name beside Kryostrap, for example in Downloads, could have been started instead
+
+SHA-256 of `Kryostrap.exe`: `40faaf1f84e862d914ab274ff560bee9c5e5da9ec6f6b2a70385f192a1b8f741`
+
 ## v1.3.0.0, 28 December 2026
 
 Kryostrap v1.3.0.0 is about Fast Flags: every flag Roblox publishes, ready-made switches, and a list of its own for Roblox Studio. Roblox also starts sooner. Your settings, flags, profiles and saved accounts are kept.
