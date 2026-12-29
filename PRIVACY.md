@@ -1,6 +1,6 @@
 # Privacy
 
-Effective 28 December 2026, for version v1.3.1.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
+Effective 29 December 2026, for version v1.3.2.0. This page covers the Kryostrap app, the Kryostrap Discord server and its bot.
 
 **In short:** the app has no analytics, advertising, crash reports or accounts of its own. We do not receive data from it.
 

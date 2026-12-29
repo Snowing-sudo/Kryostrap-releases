@@ -35,6 +35,44 @@ Until now the numbers did not follow this table. On 24 December 2026 every old v
 
 Nothing else about them changed. The files, their addresses and the number inside the program stay as they were released, so Kryostrap v0.17.0.0 still calls itself 0.12.0.
 
+## v1.3.2.0, 29 December 2026
+
+Kryostrap v1.3.2.0 makes the themes open at once and fixes about 40 faults, most of them small. Nothing was removed, and your settings, flags, profiles and saved accounts are kept.
+
+### Themes
+
+- **Appearance opens without a pause.** The small pictures of all themes come with the page. Before, each one was made from the full scene while you waited
+- Choosing a theme no longer stops the window. The scene is read in the background and fades in
+- A message no longer puts the whole theme on again, so it opens a little sooner
+
+### Fixed
+
+**Fast Flags**
+- Loading a pack or a profile first says how many of your flags it switches off, and names those first
+- A Roblox version you picked yourself no longer brings the Fast Flags of its folder along
+- The search among the ready-made settings waits until you stop typing, and sorting by area no longer makes the window stand still
+- One damaged character in a flag or settings file could keep Kryostrap from starting. Now it costs that one entry
+
+**Accounts**
+- After you removed an account, Roblox could still be started once more when its window closed late
+- A restart that could not be done switched off the automatic restart of that account
+- Signing in could show the account name although Streamer mode was on
+- The frame rate limit of your own Roblox settings could get lost when one window closed while the next one started
+
+**Privacy**
+- Deleting your data also works when Windows cannot open the saved accounts or a folder, and says what is left
+- The log no longer contains account names from questions, and exported settings hide your own folders
+- Your game could stay visible in Discord when you switched that off at the wrong moment
+
+**Everything else**
+- "No frame rate limit" was not kept on PCs with some regions, for example Swedish or Arabic
+- Forget on Home asks first when playing times would go too
+- Game history shows one line for each game, and Rejoin leads to the last server
+- A damaged Roblox download that was read-only is downloaded again
+- Escape closes the game history and About
+
+SHA-256 of `Kryostrap.exe`: `e5aa82d614cbb657fa431d89ff8e19ad7169aa0c638e23366a046b2d47dcb1ab`
+
 ## v1.3.1.0, 28 December 2026
 
 Kryostrap v1.3.1.0 fixes four faults that one more search found. Nothing else changes, and your settings, flags, profiles and saved accounts are kept.
