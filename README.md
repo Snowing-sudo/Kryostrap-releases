@@ -47,7 +47,7 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/fast-flags-light.png">
-    <img src="assets/fast-flags-dark.png" width="88%" alt="The Fast Flags page. Kryostrap's switches are at the top, and the list below says which flags Roblox accepts and which it ignores">
+    <img src="assets/fast-flags-dark.png" width="88%" alt="The Fast Flags page. Presets such as Full boost, More FPS and Steadier ping are at the top, and every flag can be set by hand below them">
   </picture>
 </p>
 <p align="center"><img src="assets/accounts.png" width="88%" alt="The Account Manager with eleven example accounts. Seven are connected, one was disconnected after 20 minutes without input, and three are offline"></p>
@@ -66,7 +66,7 @@ Kryostrap starts Roblox, keeps it up to date and brings its settings together in
 2. Compare its SHA-256 with the one on the release page. [How to do this](SECURITY.md#checking-a-download)
 3. Open the file. Windows may show a notice because the file is not signed yet. If the SHA-256 matched, select **More info**, then **Run anyway**.
 4. If Windows offers the .NET Desktop Runtime, install it and open Kryostrap again.
-5. Choose a folder and follow the steps.
+5. Press **Install**. The folder and shortcuts are under **More options**.
 6. Press **Play** in Kryostrap, or start a game on the Roblox website as usual. A short guide explains every page and can be skipped.
 
 Coming from another launcher? **Settings → General** imports your Fast Flags and mods.

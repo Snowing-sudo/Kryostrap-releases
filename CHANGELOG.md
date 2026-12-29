@@ -35,6 +35,41 @@ Until now the numbers did not follow this table. On 24 December 2026 every old v
 
 Nothing else about them changed. The files, their addresses and the number inside the program stay as they were released, so Kryostrap v0.17.0.0 still calls itself 0.12.0.
 
+## v1.4.0.0, 29 December 2026
+
+Kryostrap v1.4.0.0 has a new look and presets that anybody can use. Nothing was removed, and your settings, flags, profiles and saved accounts are kept.
+
+### A new look
+
+- **One window.** Kryostrap opens straight into Home, with one big Play button. The small menu before it is gone, and everything it had is on Home or in the menu on the left
+- **One screen to install.** Folder and shortcuts are under More options
+- New colours for Classic, a new loading window, and a short tour for whoever wants it
+
+### Presets
+
+At the top of the Fast Flags page. You see every change before it happens, and one click takes it back.
+
+- **Full boost:** the next three together
+- **More FPS:** the lowest graphics, for slower PCs
+- **Less delay:** a higher frame rate limit and exclusive fullscreen with Alt+Enter
+- **Steadier ping:** fewer lag spikes on Wi-Fi. With a cable it changes little, and no program can bring a server closer
+- **Best looks:** sharp textures and smooth edges, for strong PCs
+- **Several windows:** more than one account at the same time. Experimental
+- **Roblox standard:** turns every preset off
+
+Presets only use Fast Flags that Roblox accepts. Kryostrap changes nothing in the running game. The 71 switches, the 10 packs and the editor are still on the same page.
+
+### Fixed
+
+- About could fall behind the settings and block them, which looked like a freeze
+- Kryostrap could get stuck when the window behind a question closed, for example the loading window
+- "Many windows at once" can still be undone after a restart, and it no longer gets in the way of other settings
+- A preset is never saved without its way back
+- The search finds the presets too
+- If the window ever stops answering, the log says so
+
+SHA-256 of `Kryostrap.exe`: `68da0fa05c638174b10126c599b4c2837fbc922e8a33e734d64b8c53d2efbe44`
+
 ## v1.3.2.0, 29 December 2026
 
 Kryostrap v1.3.2.0 makes the themes open at once and fixes about 40 faults, most of them small. Nothing was removed, and your settings, flags, profiles and saved accounts are kept.
